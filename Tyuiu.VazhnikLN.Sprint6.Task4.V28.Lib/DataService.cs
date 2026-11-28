@@ -10,7 +10,7 @@ namespace Tyuiu.VazhnikLN.Sprint6.Task4.V28.Lib
             double[] mass = new double[len];
             double f;
             int k = 0;
-            for (int i = 0; i <= stopValue; i++)
+            for (int i = startValue; i <= stopValue; i++)
             {
                 f = Math.Round((Math.Cos(2 * i) + (Math.Sin(i) / (i + 2.5)) + 2 * i), 2);
                 if (i == -2.5)
