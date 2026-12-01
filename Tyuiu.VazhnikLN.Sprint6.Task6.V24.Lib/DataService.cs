@@ -23,7 +23,8 @@ namespace Tyuiu.VazhnikLN.Sprint6.Task6.V24.Lib
                     }
                 }
             }
-            return res;
+            string resnew = res.TrimEnd(' '); 
+            return resnew;
         }
     }
 }

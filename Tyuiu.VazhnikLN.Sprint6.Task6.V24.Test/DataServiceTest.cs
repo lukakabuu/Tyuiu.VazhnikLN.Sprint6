@@ -10,7 +10,7 @@ namespace Tyuiu.VazhnikLN.Sprint6.Task6.V24.Test
             DataService ds = new DataService();
             string path = Path.Combine("C:", "DataSprint6", "InPutDataFileTask6V24.txt");
             string res = ds.CollectTextFromFile(path);
-            string wait = "EovFJ Vud RgdW KwQBrOM Ewyq ";
+            string wait = "EovFJ Vud RgdW KwQBrOM Ewyq";
             Assert.AreEqual(wait, res);
 
         }
