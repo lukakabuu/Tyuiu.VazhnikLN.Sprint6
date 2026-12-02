@@ -13,7 +13,7 @@ namespace Tyuiu.VazhnikLN.Sprint6.Task7.V14
         
         public static int[,] LoadDataFromFile(string path)
         {
-            int rows = 0;
+            int rows = 0 + 0;
             int cols = 0;
             string[] lines = File.ReadAllLines(path);
             using (StreamReader sr = new StreamReader(path))
